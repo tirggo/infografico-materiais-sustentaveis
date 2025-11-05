@@ -1,34 +1,430 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NBR 15575 - Infográfico de Laboratórios</title>
+    <title>Infográfico: Materiais Sustentáveis (SP)</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.0/chart.min.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; }
-        header { background-color: #f1f1f1; padding: 1rem; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 1rem; }
-        header img { position: absolute; left: 1rem; top: 1rem; width: 60px; }
-        .chart-container { position: relative; width: 100%; max-width: 600px; margin: auto; height: 350px; }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
     </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#00A1E4',
+                        'secondary': '#00BFA6',
+                        'accent': '#00D0D0',
+                        'light': '#79E1FF',
+                        'lighter': '#B3F0FF',
+                        'dark': '#007AAB',
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="text-gray-800">
+<body class="bg-gray-100 text-gray-800">
 
-    <div class="container mx-auto p-4 md:p-8">
-        <header class="mb-12 relative text-center shadow-md">
-            <img src="dt_senai.png" alt="Logo DT SENAI-SP">
-            <div>
-                <h1 class="text-4xl md:text-5xl font-bold text-[#F94144] mb-2">O Ecossistema NBR 15575</h1>
-                <h2 class="text-xl md:text-2xl font-light text-gray-600">Análise de Laboratórios e Ensaios de Desempenho no Brasil</h2>
-            </div>
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-primary mb-4">A Revolução Verde na Construção</h1>
+            <p class="text-xl text-gray-700 max-w-3xl mx-auto">Um panorama sobre o mercado de materiais sustentáveis no Estado de São Paulo e seu impacto financeiro e ambiental.</p>
         </header>
 
-        <main class="text-center text-gray-600">
-            <p class="mb-8 text-lg">Visualização interativa dos principais laboratórios que atuam com a NBR 15575 no Brasil, incluindo comparativos financeiros, investimentos e nichos de atuação.</p>
-            <p class="text-sm text-gray-500">Abra o projeto completo no repositório do GitHub para explorar os gráficos e análises interativas.</p>
-        </main>
-    </div>
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-dark mb-8">O Cenário Econômico: Um Setor em Crescimento</h2>
+            <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto mb-8">
+                Impulsionado pela agenda ESG (Ambiental, Social e Governança), o setor de construção civil brasileiro demonstra vigor, com um reflexo direto na projeção de expansão dos materiais ecológicos.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                    <span class="text-5xl font-bold text-primary block">R$ 359,5 Bi</span>
+                    <span class="text-lg text-gray-600 mt-2 block">Faturamento da Construção Civil (PIB) em 2024</span>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                    <span class="text-5xl font-bold text-secondary block">+4,3%</span>
+                    <span class="text-lg text-gray-600 mt-2 block">Crescimento do Setor em 2024</span>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                    <span class="text-5xl font-bold text-accent block">~2,9%</span>
+                    <span class="text-lg text-gray-600 mt-2 block">Projeção de Expansão (Materiais Sustentáveis) para 2025</span>
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 text-center mt-4 italic">
+                Fonte: Dados financeiros (PIB 2024, ref. Brasil) e projeções do setor (2025) fornecidos no briefing inicial.
+            </p>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-dark mb-8">Análise de Materiais: O que define a Construção Verde?</h2>
+            <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto mb-8">
+                A sustentabilidade na construção se baseia em reduzir o impacto ambiental, melhorar a eficiência energética e garantir a saúde dos ocupantes. Analisamos 7 materiais-chave disponíveis em SP.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+                    <span class="text-5xl mb-3">🧱</span>
+                    <h3 class="text-xl font-bold text-primary mb-3">Tijolo Ecológico (Solo-Cimento)</h3>
+                    <p class="text-sm text-gray-600 mb-4">Não utiliza fornos, reduzindo drasticamente a emissão de $\text{CO}_2$. Possui câmaras de ar que melhoram o isolamento térmico e acústico.</p>
+                    <div class="mt-auto">
+                        <span class="font-semibold text-secondary">Benefício Chave:</span>
+                        <p class="text-sm">Obra mais rápida e barata por m², com economia em argamassa e eliminação de reboco/chapisco.</p>
+                        <span class="font-semibold text-red-600 mt-2">Obstáculo:</span>
+                        <p class="text-sm">Custo inicial do milheiro é mais alto, o que pode assustar clientes e construtores menos familiarizados.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+                    <span class="text-5xl mb-3">🌳</span>
+                    <h3 class="text-xl font-bold text-primary mb-3">Madeira Certificada (Reflorest./Demolição)</h3>
+                    <p class="text-sm text-gray-600 mb-4">Proveniente de manejo florestal sustentável (FSC/Cerflor) ou demolição, combate a exploração ilegal e absorve $\text{CO}_2$.</p>
+                    <div class="mt-auto">
+                        <span class="font-semibold text-secondary">Benefício Chave:</span>
+                        <p class="text-sm">Leveza e velocidade de montagem, especialmente em sistemas como Wood Frame.</p>
+                        <span class="font-semibold text-red-600 mt-2">Obstáculo:</span>
+                        <p class="text-sm">Custo inicial da madeira certificada ($8,5\%$ a $15\%$ mais alto) e preconceito com risco de incêndio (mitigado com tratamento).</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+                    <span class="text-5xl mb-3">🎨</span>
+                    <h3 class="text-xl font-bold text-primary mb-3">Tintas e Vernizes Ecológicos</h3>
+                    <p class="text-sm text-gray-600 mb-4">Livres de VOCs (Compostos Orgânicos Voláteis), utilizam pigmentos minerais e vegetais, sem solventes de petróleo.</p>
+                    <div class="mt-auto">
+                        <span class="font-semibold text-secondary">Benefício Chave:</span>
+                        <p class="text-sm">Melhora drástica da qualidade do ar interno, eliminando riscos de alergias e problemas respiratórios.</p>
+                        <span class="font-semibold text-red-600 mt-2">Obstáculo:</span>
+                        <p class="text-sm">Custo inicial por galão é superior e a variedade de cores e texturas ainda é menor que a das tintas sintéticas.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+                    <span class="text-5xl mb-3">🏡</span>
+                    <h3 class="text-xl font-bold text-primary mb-3">Telhados Verdes e Telhas Ecológicas</h3>
+                    <p class="text-sm text-gray-600 mb-4">Telhados verdes usam vegetação para isolamento. Telhas ecológicas usam fibras recicladas (PET, Tetra Pak).</p>
+                    <div class="mt-auto">
+                        <span class="font-semibold text-secondary">Benefício Chave:</span>
+                        <p class="text-sm">(Telhado Verde) Redução de até 7°C na temperatura interna, gerando grande economia com ar-condicionado e controle de enchentes.</p>
+                        <span class="font-semibold text-red-600 mt-2">Obstáculo:</span>
+                        <p class="text-sm">(Telhado Verde) Alto custo de implantação (R$ 250-600/m²), manutenção e necessidade de reforço estrutural.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+                    <span class="text-5xl mb-3">♻️</span>
+                    <h3 class="text-xl font-bold text-primary mb-3">Isolamento de PET (Lã de PET)</h3>
+                    <p class="text-sm text-gray-600 mb-4">Feito de fibras de garrafas PET recicladas. É hipoalergênico (não coça), não propaga fogo e é resistente a mofo.</p>
+                    <div class="mt-auto">
+                        <span class="font-semibold text-secondary">Benefício Chave:</span>
+                        <p class="text-sm">Redireciona milhões de garrafas do aterro, é fácil de manusear e tem preço competitivo com a lã de vidro.</p>
+                        <span class="font-semibold text-red-600 mt-2">Obstáculo:</span>
+                        <p class="text-sm">Preconceito por ser um material "reciclado" e falta histórica de normatização (que vem mudando com a NBR 15575).</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 flex flex-col">
+                    <span class="text-5xl mb-3">🏗️</span>
+                    <h3 class="text-xl font-bold text-primary mb-3">Bioconcreto e Concreto com Escória</h3>
+                    <p class="text-sm text-gray-600 mb-4">Bioconcreto usa bactérias para "cicrizar" fissuras. Outros concretos usam escória (resíduo industrial) para substituir parte do cimento.</p>
+                    <div class="mt-auto">
+                        <span class="font-semibold text-secondary">Benefício Chave:</span>
+                        <p class="text-sm">Reduz o $\text{CO}_2$ (menos cimento) e aumenta drasticamente a vida útil da estrutura, economizando até 50% em manutenção.</p>
+                        <span class="font-semibold text-red-600 mt-2">Obstáculo:</span>
+                        <p class="text-sm">(Bioconcreto) Custo inicial muito elevado e baixa escala de produção no mercado atual.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção Estudo de Caso com Gemini -->
+        <section class="my-12">
+            <h2 class="text-3xl font-bold text-center text-dark mb-8">✨ Estudo de Caso Dinâmico (Gemini API)</h2>
+            <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto mb-6">
+                Use a inteligência artificial do Gemini para buscar um exemplo de projeto sustentável recente no Estado de São Paulo e analisar seus benefícios principais. O resultado é baseado em dados em tempo real.
+            </p>
+            <div class="bg-white rounded-lg shadow-xl p-6 max-w-4xl mx-auto">
+                <button id="generateCaseStudyBtn" class="w-full py-3 px-4 bg-secondary text-white font-semibold rounded-lg shadow-md hover:bg-light transition duration-300 transform hover:scale-[1.01] flex items-center justify-center">
+                    <span class="text-xl mr-3">🔍✨</span> Gerar Estudo de Caso em SP
+                </button>
+                <div id="caseStudyResult" class="mt-6 hidden">
+                    <h3 class="text-xl font-bold text-dark mb-3">Resultado da Análise:</h3>
+                    <div id="caseStudyText" class="p-4 bg-gray-50 border-l-4 border-primary rounded-r-lg text-gray-700 italic"></div>
+                    <div id="caseStudySources" class="mt-4 text-xs text-gray-500"></div>
+                </div>
+                <div id="caseStudyLoading" class="mt-6 text-center hidden">
+                    <div class="inline-block animate-spin rounded-full h-8 w-8 border-4 border-primary border-t-transparent"></div>
+                    <p class="text-primary mt-2">Buscando e analisando dados em tempo real...</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="my-12">
+            <h2 class="text-3xl font-bold text-center text-dark mb-8">Equação Econômica: Custo Inicial vs. Economia no Ciclo de Vida</h2>
+            <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto mb-8">
+                Muitos materiais sustentáveis possuem um custo inicial mais alto, mas geram economia significativa a longo prazo (na conta de energia, manutenção ou durabilidade). O gráfico abaixo compara o custo de aquisição relativo com o potencial de economia futura.
+            </p>
+            <div class="bg-white rounded-lg shadow-md p-4 md:p-6">
+                <div class="chart-container">
+                    <canvas id="economicsChart"></canvas>
+                </div>
+                <p class="text-xs text-gray-500 text-right mt-3 italic pr-2">
+                    Fonte: Análise qualitativa (Custo Inicial vs. Potencial de Economia) baseada nos dados do briefing.
+                </p>
+            </div>
+        </section>
+        
+        <section class="my-12">
+            <h2 class="text-3xl font-bold text-center text-dark mb-8">Principais Barreiras para Adoção em SP</h2>
+            <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto mb-8">
+                Apesar dos benefícios claros, a adoção em massa enfrenta desafios. Identificamos os obstáculos mais citados entre os principais materiais, destacando onde o mercado precisa amadurecer.
+            </p>
+            <div class="bg-white rounded-lg shadow-md p-4 md:p-6">
+                <div class="chart-container">
+                    <canvas id="barriersChart"></canvas>
+                </div>
+                <p class="text-xs text-gray-500 text-right mt-3 italic pr-2">
+                    Fonte: Compilação quantitativa dos obstáculos listados no briefing (Nº de menções).
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-8 text-gray-600 bg-gray-200 mt-12">
+        <p>Infográfico gerado com base em dados do setor de construção civil e materiais sustentáveis.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const tooltipCallback = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+            
+            // Lógica para Exponential Backoff
+            const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+            async function fetchWithRetry(url, options, maxRetries = 5) {
+                for (let i = 0; i < maxRetries; i++) {
+                    try {
+                        const response = await fetch(url, options);
+                        if (response.ok) {
+                            return response;
+                        } else if (response.status === 429 && i < maxRetries - 1) {
+                            const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                            await sleep(delay);
+                        } else {
+                            throw new Error(`API error: ${response.statusText}`);
+                        }
+                    } catch (error) {
+                        if (i === maxRetries - 1) throw error;
+                        const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                        await sleep(delay);
+                    }
+                }
+            }
+
+
+            // FUNÇÃO GEMINI API: GERADOR DE ESTUDO DE CASO
+            const caseStudyBtn = document.getElementById('generateCaseStudyBtn');
+            const caseStudyResult = document.getElementById('caseStudyResult');
+            const caseStudyText = document.getElementById('caseStudyText');
+            const caseStudySources = document.getElementById('caseStudySources');
+            const caseStudyLoading = document.getElementById('caseStudyLoading');
+
+            async function generateCaseStudy() {
+                caseStudyBtn.disabled = true;
+                caseStudyLoading.classList.remove('hidden');
+                caseStudyResult.classList.add('hidden');
+                caseStudyText.innerHTML = '';
+                caseStudySources.innerHTML = '';
+
+                try {
+                    // System instruction em português para garantir o formato final
+                    const systemPrompt = "Você é um analista de sustentabilidade da construção civil. Sua tarefa é fornecer uma breve análise concisa em português de 1 parágrafo (máximo 5 frases) sobre um projeto de construção sustentável no Estado de São Paulo, destacando o material chave utilizado e o principal benefício ambiental/econômico alcançado. Use as informações encontradas na busca.";
+                    // User query em inglês para melhorar a eficácia da busca global
+                    const userQuery = "Find a recent construction project in São Paulo state that utilized sustainable materials (like ecological brick, certified wood, or bioconcrete) and summarize the project's main sustainable feature and impact in one short paragraph in Portuguese.";
+                    const apiKey = "";
+                    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+                    const payload = {
+                        contents: [{ parts: [{ text: userQuery }] }],
+                        tools: [{ "google_search": {} }],
+                        systemInstruction: {
+                            parts: [{ text: systemPrompt }]
+                        },
+                    };
+
+                    const response = await fetchWithRetry(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    const result = await response.json();
+                    const candidate = result.candidates?.[0];
+
+                    if (candidate && candidate.content?.parts?.[0]?.text) {
+                        const text = candidate.content.parts[0].text;
+                        let sources = [];
+                        const groundingMetadata = candidate.groundingMetadata;
+
+                        if (groundingMetadata && groundingMetadata.groundingAttributions) {
+                            sources = groundingMetadata.groundingAttributions
+                                .map(attribution => ({
+                                    uri: attribution.web?.uri,
+                                    title: attribution.web?.title,
+                                }))
+                                .filter(source => source.uri && source.title);
+                        }
+
+                        caseStudyText.textContent = text;
+                        
+                        if (sources.length > 0) {
+                            caseStudySources.innerHTML = 'Fontes de Informação (Google Search): ' + sources.map(s => 
+                                `<a href="${s.uri}" target="_blank" class="text-primary hover:underline">${s.title}</a>`
+                            ).join(' | ');
+                        } else {
+                            caseStudySources.textContent = 'Fontes não disponíveis para este resultado.';
+                        }
+
+                        caseStudyResult.classList.remove('hidden');
+                    } else {
+                        caseStudyText.textContent = 'Desculpe, não foi possível gerar o estudo de caso. Tente novamente mais tarde.';
+                        caseStudyResult.classList.remove('hidden');
+                    }
+
+                } catch (error) {
+                    caseStudyText.textContent = `Erro ao processar a solicitação: Verifique o console.`;
+                    caseStudyResult.classList.remove('hidden');
+                    console.error("Erro na API Gemini:", error);
+                } finally {
+                    caseStudyBtn.disabled = false;
+                    caseStudyLoading.classList.add('hidden');
+                }
+            }
+
+            caseStudyBtn.addEventListener('click', generateCaseStudy);
+            
+            // Gráfico Equação Econômica
+            // CORREÇÃO: Alterado de 'd' para '2d'
+            const economicsCtx = document.getElementById('economicsChart').getContext('2d');
+            new Chart(economicsCtx, {
+                type: 'bar',
+                data: {
+                    labels: [
+                        'Tijolo Ecológico', 
+                        'Madeira Certificada', 
+                        'Tintas Ecológicas', 
+                        ['Telhado Verde', '(Alto Custo)'], 
+                        'Bioconcreto', 
+                        'Isolamento PET'
+                    ],
+                    datasets: [
+                        {
+                            label: 'Custo Inicial Relativo (1=Baixo, 3=Alto)',
+                            data: [2, 3, 2, 3, 3, 1],
+                            backgroundColor: '#00D0D0',
+                            borderColor: '#00D0D0',
+                            borderWidth: 1
+                        },
+                        {
+                            label: 'Potencial de Economia (1=Baixo, 3=Alto)',
+                            data: [3, 2, 2, 3, 3, 1],
+                            backgroundColor: '#00A1E4',
+                            borderColor: '#00A1E4',
+                            borderWidth: 1
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 3.5,
+                            ticks: {
+                                stepSize: 1
+                            }
+                        }
+                    },
+                    ...tooltipCallback
+                }
+            });
+
+            // Gráfico de Barreiras
+            const barriersCtx = document.getElementById('barriersChart').getContext('2d');
+            new Chart(barriersCtx, {
+                type: 'bar',
+                data: {
+                    labels: [
+                        'Custo Inicial Elevado', 
+                        ['Necessidade de', 'Mão de Obra'], 
+                        ['Preconceito /', 'Falta de Familiaridade'], 
+                        ['Baixa Escala /', 'Logística'], 
+                        'Falta de Normatização'
+                    ],
+                    datasets: [{
+                        label: 'Frequência do Obstáculo (Nº de menções)',
+                        data: [6, 2, 4, 3, 1],
+                        backgroundColor: '#00BFA6',
+                        borderColor: '#00BFA6',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            ticks: {
+                                stepSize: 1
+                            }
+                        }
+                    },
+                    ...tooltipCallback
+                }
+            });
+        });
+    </script>
 </body>
 </html>
